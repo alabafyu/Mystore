@@ -1,0 +1,27 @@
+﻿@model Mystore.Models.Category
+
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Areas/Admin/Views/Shared/AdminLayout.cshtml";
+}
+
+<h2>Thông Tin Chi Tiết</h2>
+
+<div>
+    <h4>Category</h4>
+    <hr />
+    <dl class="dropdown-menu-left">
+        <dt>
+            @Html.DisplayNameFor(model => model.CategoryID)
+            Tên Danh Mục
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.CategoryID)
+        </dd>
+    </dl>
+</div>
+<p>
+   
+    @Html.ActionLink("Cập Nhật", "Edit", new { id = Model.CategoryID }, new { @class = "btn btn-primary" })
+    @Html.ActionLink("Quay Lại Danh sách ", "Index",null, new { @class = "btn btn-primary" })
+</p>
